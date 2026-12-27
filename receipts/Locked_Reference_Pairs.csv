@@ -1,0 +1,46 @@
+﻿overlay_accession,overlay_label,disease,reference_accession,reference_label,n_tf_common,observed_spearman_rho,additive_predicted_spearman_rho,fraction_explained_by_additive_marginals,additive_overprediction,residual_spearman_rho,coverage_disclosed
+GSM6449878,NSCLC TIL,NSCLC,GSE174367,Locked adult brain,446,0.456099,0.331878,0.7276,no,0.465654,no
+GSM6449878,NSCLC TIL,NSCLC,PBMC10k,Locked 10k PBMC multiome,446,0.512502,0.39888,0.7783,no,0.537804,no
+GSM6449878,NSCLC TIL,NSCLC,GSE206767,Locked fibroblast/induced-neuron mix,446,0.487937,0.363445,0.7449,no,0.481298,no
+GSM5402772,MPNST,MPNST,GSE174367,Locked adult brain,446,0.311188,0.34888,1.1211,yes,0.315979,yes
+GSM5402772,MPNST,MPNST,PBMC10k,Locked 10k PBMC multiome,446,0.278459,0.315994,1.1348,yes,0.202849,yes
+GSM5402772,MPNST,MPNST,GSE206767,Locked fibroblast/induced-neuron mix,446,0.337305,0.394578,1.1698,yes,0.360065,yes
+GSM5124061,PDX 390,PDX_390,GSE174367,Locked adult brain,446,0.316626,0.337396,1.0656,yes,0.306481,yes
+GSM5124061,PDX 390,PDX_390,PBMC10k,Locked 10k PBMC multiome,446,0.284257,0.307188,1.0807,yes,0.193155,yes
+GSM5124061,PDX 390,PDX_390,GSE206767,Locked fibroblast/induced-neuron mix,446,0.359022,0.391408,1.0902,yes,0.34751,yes
+GSM6044075,CRC LM,CRC_LM,GSE174367,Locked adult brain,446,0.514635,0.374356,0.7274,no,0.5631,no
+GSM6044075,CRC LM,CRC_LM,PBMC10k,Locked 10k PBMC multiome,446,0.488265,0.393961,0.8069,no,0.482303,no
+GSM6044075,CRC LM,CRC_LM,GSE206767,Locked fibroblast/induced-neuron mix,446,0.548633,0.397662,0.7248,no,0.601869,no
+GSM7734712,IDHmut,IDHmut_glioma,GSE174367,Locked adult brain,446,0.558106,0.348514,0.6245,no,0.559708,no
+GSM7734712,IDHmut,IDHmut_glioma,PBMC10k,Locked 10k PBMC multiome,446,0.781433,0.409535,0.5241,no,0.835141,no
+GSM7734712,IDHmut,IDHmut_glioma,GSE206767,Locked fibroblast/induced-neuron mix,446,0.464494,0.34804,0.7493,no,0.439268,no
+GSM8852347,mPCa,mPCa,GSE174367,Locked adult brain,446,0.501364,0.368648,0.7353,no,0.551095,no
+GSM8852347,mPCa,mPCa,PBMC10k,Locked 10k PBMC multiome,446,0.638002,0.392581,0.6153,no,0.671679,no
+GSM8852347,mPCa,mPCa,GSE206767,Locked fibroblast/induced-neuron mix,446,0.420357,0.36958,0.8792,no,0.44712,no
+GSM6044073,CRC,CRC,GSE174367,Locked adult brain,446,0.528509,0.373561,0.7068,no,0.588805,no
+GSM6044073,CRC,CRC,PBMC10k,Locked 10k PBMC multiome,446,0.503843,0.395761,0.7855,no,0.511243,no
+GSM6044073,CRC,CRC,GSE206767,Locked fibroblast/induced-neuron mix,446,0.528826,0.391031,0.7394,no,0.583945,no
+GSM7734713,IDHmut,IDHmut_glioma,GSE174367,Locked adult brain,446,0.58693,0.401856,0.6847,no,0.605792,no
+GSM7734713,IDHmut,IDHmut_glioma,PBMC10k,Locked 10k PBMC multiome,446,0.762277,0.420991,0.5523,no,0.774785,no
+GSM7734713,IDHmut,IDHmut_glioma,GSE206767,Locked fibroblast/induced-neuron mix,446,0.495046,0.403128,0.8143,no,0.485365,no
+GSM8462143,LUAD ALK,LUAD_ALK,GSE174367,Locked adult brain,446,0.561466,0.382819,0.6818,no,0.556154,no
+GSM8462143,LUAD ALK,LUAD_ALK,PBMC10k,Locked 10k PBMC multiome,446,0.780515,0.424883,0.5444,no,0.821839,no
+GSM8462143,LUAD ALK,LUAD_ALK,GSE206767,Locked fibroblast/induced-neuron mix,446,0.526054,0.39243,0.746,no,0.489312,no
+GSM6638254,osteosarcoma,osteosarcoma,GSE174367,Locked adult brain,446,0.333759,0.353287,1.0585,yes,0.314706,yes
+GSM6638254,osteosarcoma,osteosarcoma,PBMC10k,Locked 10k PBMC multiome,446,0.291815,0.318782,1.0924,yes,0.192779,yes
+GSM6638254,osteosarcoma,osteosarcoma,GSE206767,Locked fibroblast/induced-neuron mix,446,0.376462,0.408094,1.084,yes,0.379442,yes
+GSM5952324,medulloblastoma,medulloblastoma,GSE174367,Locked adult brain,446,0.287818,0.344798,1.198,yes,0.323007,yes
+GSM5952324,medulloblastoma,medulloblastoma,PBMC10k,Locked 10k PBMC multiome,446,0.259198,0.317572,1.2252,yes,0.213564,yes
+GSM5952324,medulloblastoma,medulloblastoma,GSE206767,Locked fibroblast/induced-neuron mix,446,0.316694,0.391931,1.2376,yes,0.356505,yes
+GSE210745_MMlines,melanoma,melanoma,GSE174367,Locked adult brain,446,0.453518,0.409075,0.902,no,0.368511,no
+GSE210745_MMlines,melanoma,melanoma,PBMC10k,Locked 10k PBMC multiome,446,0.402504,0.366902,0.9115,no,0.244022,no
+GSE210745_MMlines,melanoma,melanoma,GSE206767,Locked fibroblast/induced-neuron mix,446,0.529635,0.460418,0.8693,no,0.485112,no
+GSM8800250,pAML xeno,pAML_NUP98_NSD1,GSE174367,Locked adult brain,446,0.544144,0.347919,0.6394,no,0.526947,no
+GSM8800250,pAML xeno,pAML_NUP98_NSD1,PBMC10k,Locked 10k PBMC multiome,446,0.814119,0.422435,0.5189,no,0.873227,no
+GSM8800250,pAML xeno,pAML_NUP98_NSD1,GSE206767,Locked fibroblast/induced-neuron mix,446,0.500084,0.356971,0.7138,no,0.455219,no
+GSM6659807,NB MYCN M1,neuroblastoma,GSE174367,Locked adult brain,446,0.563236,0.367733,0.6529,no,0.600848,no
+GSM6659807,NB MYCN M1,neuroblastoma,PBMC10k,Locked 10k PBMC multiome,446,0.608137,0.41562,0.6834,no,0.631641,no
+GSM6659807,NB MYCN M1,neuroblastoma,GSE206767,Locked fibroblast/induced-neuron mix,446,0.54196,0.373885,0.6899,no,0.528422,no
+GSE129785_TME-All,BCC/SCC TME,BCC_SCC_TME,GSE174367,Locked adult brain,446,0.542913,0.368666,0.6791,no,0.539382,no
+GSE129785_TME-All,BCC/SCC TME,BCC_SCC_TME,PBMC10k,Locked 10k PBMC multiome,446,0.649956,0.421654,0.6487,no,0.772791,no
+GSE129785_TME-All,BCC/SCC TME,BCC_SCC_TME,GSE206767,Locked fibroblast/induced-neuron mix,446,0.559087,0.383248,0.6855,no,0.480016,no

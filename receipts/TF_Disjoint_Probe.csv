@@ -1,0 +1,61 @@
+﻿overlay_accession,display_label,proxy_family,adjusted_spearman_rho_mean,marginal_spearman_rho_mean,permutation_p,n_permutations,n_test_edges,coverage_status
+GSM6449878,NSCLC TIL,Locked adult brain,0.072459914,0.19364432,0.001,999,135,gate_pass
+GSM6449878,NSCLC TIL,Locked 10k PBMC multiome,0.13478865,0.23327745,0.001,999,135,gate_pass
+GSM6449878,NSCLC TIL,Locked fibroblast/induced-neuron mix,0.10334944,0.21709178,0.001,999,135,gate_pass
+GSM6449878,NSCLC TIL,Random edge-assignment floor,-0.0024691794,0.0002509873,0.219,999,135,gate_pass
+GSM5402772,MPNST,Locked adult brain,-0.035461582,0.1335024,0.001,999,135,disclosed_below_0.90
+GSM5402772,MPNST,Locked 10k PBMC multiome,-0.0047074409,0.10021098,0.032,999,135,disclosed_below_0.90
+GSM5402772,MPNST,Locked fibroblast/induced-neuron mix,0.021991173,0.10052136,0.001,999,135,disclosed_below_0.90
+GSM5402772,MPNST,Random edge-assignment floor,-0.00024440891,0.0032310758,0.905,999,135,disclosed_below_0.90
+GSM5124061,PDX 390,Locked adult brain,0.019819386,0.10455433,0.001,999,135,disclosed_below_0.90
+GSM5124061,PDX 390,Locked 10k PBMC multiome,0.0090200429,0.10058433,0.001,999,135,disclosed_below_0.90
+GSM5124061,PDX 390,Locked fibroblast/induced-neuron mix,0.018941231,0.10828909,0.001,999,135,disclosed_below_0.90
+GSM5124061,PDX 390,Random edge-assignment floor,0.00056023238,0.0017681776,0.801,999,135,disclosed_below_0.90
+GSM6044075,CRC LM,Locked adult brain,0.085232385,0.23413656,0.001,999,135,gate_pass
+GSM6044075,CRC LM,Locked 10k PBMC multiome,0.10854667,0.19737173,0.001,999,135,gate_pass
+GSM6044075,CRC LM,Locked fibroblast/induced-neuron mix,0.13907065,0.25738673,0.001,999,135,gate_pass
+GSM6044075,CRC LM,Random edge-assignment floor,-0.0010404996,0.0019473984,0.623,999,135,gate_pass
+GSM7734712,IDHmut,Locked adult brain,0.13712783,0.2747696,0.001,999,135,gate_pass
+GSM7734712,IDHmut,Locked 10k PBMC multiome,0.25719036,0.42346076,0.001,999,135,gate_pass
+GSM7734712,IDHmut,Locked fibroblast/induced-neuron mix,0.10414104,0.17565193,0.001,999,135,gate_pass
+GSM7734712,IDHmut,Random edge-assignment floor,3.2888809e-05,0.0018148406,0.989,999,135,gate_pass
+GSM8852347,mPCa,Locked adult brain,0.078481175,0.23361754,0.001,999,135,gate_pass
+GSM8852347,mPCa,Locked 10k PBMC multiome,0.16095924,0.30643936,0.001,999,135,gate_pass
+GSM8852347,mPCa,Locked fibroblast/induced-neuron mix,0.07882981,0.16576254,0.001,999,135,gate_pass
+GSM8852347,mPCa,Random edge-assignment floor,-0.00059680376,7.6268341e-05,0.764,999,135,gate_pass
+GSM6044073,CRC,Locked adult brain,0.092179064,0.24514637,0.001,999,135,gate_pass
+GSM6044073,CRC,Locked 10k PBMC multiome,0.11345744,0.2121656,0.001,999,135,gate_pass
+GSM6044073,CRC,Locked fibroblast/induced-neuron mix,0.13013663,0.24347335,0.001,999,135,gate_pass
+GSM6044073,CRC,Random edge-assignment floor,0.00060804723,0.0021996843,0.752,999,135,gate_pass
+GSM7734713,IDHmut,Locked adult brain,0.14933844,0.29571074,0.001,999,135,gate_pass
+GSM7734713,IDHmut,Locked 10k PBMC multiome,0.24717551,0.40743168,0.001,999,135,gate_pass
+GSM7734713,IDHmut,Locked fibroblast/induced-neuron mix,0.11505581,0.19682206,0.001,999,135,gate_pass
+GSM7734713,IDHmut,Random edge-assignment floor,-0.00079955313,0.00087288824,0.713,999,135,gate_pass
+GSM8462143,LUAD ALK,Locked adult brain,0.14637903,0.27692729,0.001,999,135,gate_pass
+GSM8462143,LUAD ALK,Locked 10k PBMC multiome,0.28474557,0.42820397,0.001,999,135,gate_pass
+GSM8462143,LUAD ALK,Locked fibroblast/induced-neuron mix,0.12964203,0.20264878,0.001,999,135,gate_pass
+GSM8462143,LUAD ALK,Random edge-assignment floor,-0.00086331439,0.00074412532,0.68,999,135,gate_pass
+GSM6638254,osteosarcoma,Locked adult brain,-0.020631691,0.14314189,0.001,999,135,disclosed_below_0.90
+GSM6638254,osteosarcoma,Locked 10k PBMC multiome,0.0073184131,0.10344887,0.003,999,135,disclosed_below_0.90
+GSM6638254,osteosarcoma,Locked fibroblast/induced-neuron mix,0.032386065,0.12173743,0.001,999,135,disclosed_below_0.90
+GSM6638254,osteosarcoma,Random edge-assignment floor,-0.00069062893,0.00047312894,0.749,999,135,disclosed_below_0.90
+GSM5952324,medulloblastoma,Locked adult brain,0.0030468851,0.09682972,0.147,999,135,disclosed_below_0.90
+GSM5952324,medulloblastoma,Locked 10k PBMC multiome,-0.0019491379,0.084457281,0.36,999,135,disclosed_below_0.90
+GSM5952324,medulloblastoma,Locked fibroblast/induced-neuron mix,0.010445815,0.091772576,0.001,999,135,disclosed_below_0.90
+GSM5952324,medulloblastoma,Random edge-assignment floor,-0.0011343627,0.0013581797,0.58,999,135,disclosed_below_0.90
+GSE210745_MMlines,melanoma,Locked adult brain,0.081008591,0.21011562,0.001,999,135,gate_pass
+GSE210745_MMlines,melanoma,Locked 10k PBMC multiome,0.06884485,0.17763021,0.001,999,135,gate_pass
+GSE210745_MMlines,melanoma,Locked fibroblast/induced-neuron mix,0.12300584,0.21573502,0.001,999,135,gate_pass
+GSE210745_MMlines,melanoma,Random edge-assignment floor,-0.00017796216,0.0019566937,0.927,999,135,gate_pass
+GSM8800250,pAML xeno,Locked adult brain,0.13538148,0.26334087,0.001,999,135,gate_pass
+GSM8800250,pAML xeno,Locked 10k PBMC multiome,0.30829956,0.45065028,0.001,999,135,gate_pass
+GSM8800250,pAML xeno,Locked fibroblast/induced-neuron mix,0.11412647,0.18463376,0.001,999,135,gate_pass
+GSM8800250,pAML xeno,Random edge-assignment floor,0.00064701429,0.0020547528,0.764,999,135,gate_pass
+GSM6659807,NB MYCN M1,Locked adult brain,0.13855888,0.27641221,0.001,999,135,gate_pass
+GSM6659807,NB MYCN M1,Locked 10k PBMC multiome,0.1931587,0.27092311,0.001,999,135,gate_pass
+GSM6659807,NB MYCN M1,Locked fibroblast/induced-neuron mix,0.13620847,0.22809725,0.001,999,135,gate_pass
+GSM6659807,NB MYCN M1,Random edge-assignment floor,-0.0018112969,0.0005746035,0.401,999,135,gate_pass
+GSE129785_TME-All,BCC/SCC TME,Locked adult brain,0.18402005,0.28226706,0.001,999,135,gate_pass
+GSE129785_TME-All,BCC/SCC TME,Locked 10k PBMC multiome,0.26868677,0.32798197,0.001,999,135,gate_pass
+GSE129785_TME-All,BCC/SCC TME,Locked fibroblast/induced-neuron mix,0.1276589,0.17668394,0.001,999,135,gate_pass
+GSE129785_TME-All,BCC/SCC TME,Random edge-assignment floor,0.0006406899,0.0032333467,0.794,999,135,gate_pass

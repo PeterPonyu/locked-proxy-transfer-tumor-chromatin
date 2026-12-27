@@ -1,0 +1,17 @@
+﻿manuscript_item,content,source_data_files,data_scope
+Figure 1,Study design and scored-overlay workflow,Overlay_Census.csv,15 overlays
+Figure 2,Tumor-to-locked-reference agreement,Locked_Reference_Pairs.csv; Overlay_Transfer_Summary.csv,45 locked pairs; 15 overlays
+Figure 3,Additive over-prediction and residual agreement,Locked_Reference_Pairs.csv,45 locked pairs
+Figure 4,Panel occupancy and coordinate overflow,Overlay_Census.csv,15 overlays
+Figure 5,Occupancy versus locked-reference transfer,Overlay_Census.csv; Overlay_Transfer_Summary.csv,15 overlays
+Figure 6,TF-disjoint probe and random floor,TF_Disjoint_Probe.csv,60 overlay-family rows
+Figure 7,Tumor-to-tumor peer agreement,Tumor_Peer_Pairs.csv; Tumor_Peer_Overlay_Summary.csv,105 peer pairs; 15 overlays
+Table 1,Tumor overlay census,Overlay_Census.csv,15 overlays
+Table 2,Locked-reference pair statistics,Locked_Reference_Pairs.csv,45 pairs
+Table 3,Per-overlay transfer ranges,Overlay_Transfer_Summary.csv,15 overlays
+Table 4,Overlay gates,Overlay_Census.csv; TF_Disjoint_Probe.csv,15 overlays
+Table 5,Protocol comparison and scope,No numerical source-data table; synthesis of cited literature,Qualitative comparison
+Table 6,Tumor peer-agreement highlights,Tumor_Peer_Pairs.csv; Tumor_Peer_Overlay_Summary.csv,105 pairs
+Table 7,Coverage disclosure and overflow,Overlay_Census.csv; Overlay_Transfer_Summary.csv,15 overlays
+Table 8,TF-disjoint probe,TF_Disjoint_Probe.csv,60 overlay-family rows
+Table 9,External validation checks,External_Validation_Summary.csv; CRC_Paired_Validation.csv; CRC_Within_Model_Shifts.csv; Neural_PerturbSeq_Eligibility.csv,5 summary checks plus row-level values

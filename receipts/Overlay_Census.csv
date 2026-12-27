@@ -1,0 +1,16 @@
+﻿overlay_accession,display_label,disease_label,cell_or_sample_label,deposited_genome,n_cells,n_peaks,n_peak_gene_links,n_genes_with_peak,n_tfs_with_peak,gene_coverage_fraction,tf_coverage_fraction,coverage_status,n_peaks_beyond_grch38,in_bounds_peak_fraction,n_locked_reference_pairs,n_additive_overpredicted_locked_pairs
+GSM6449878,NSCLC TIL,NSCLC,TIL eTreg,hg38,3179,80580,5511,1162,432,0.968333,0.96861,gate_pass,0,1,3,0
+GSM5402772,MPNST,MPNST,MPNST_2-084,hg38,1658,85858,3168,737,309,0.614167,0.692825,disclosed_below_0.90,699,0.99185865,3,3
+GSM5124061,PDX 390,PDX_390,PDX_390_vehicle,hg38,3350,117912,4348,819,321,0.6825,0.719731,disclosed_below_0.90,1134,0.99038266,3,3
+GSM6044075,CRC LM,CRC_LM,CRC liver met,hg38,6617,105343,5233,1160,426,0.966667,0.955157,gate_pass,0,1,3,0
+GSM7734712,IDHmut,IDHmut_glioma,IDH-mutant glioma MGH230,hg38,7028,125017,6725,1196,443,0.996667,0.993274,gate_pass,0,1,3,0
+GSM8852347,mPCa,mPCa,mPCa MH_07-042-M2,hg38,3147,94758,4053,1159,420,0.965833,0.941704,gate_pass,0,1,3,0
+GSM6044073,CRC,CRC,CRC primary,hg38,3268,106928,4810,1171,429,0.975833,0.961883,gate_pass,0,1,3,0
+GSM7734713,IDHmut,IDHmut_glioma,IDH-mutant glioma MGH231,hg38,3720,166130,7931,1196,443,0.996667,0.993274,gate_pass,0,1,3,0
+GSM8462143,LUAD ALK,LUAD_ALK,ALK+ LUAD AL05,GRCh38,8872,198181,9372,1198,445,0.998333,0.997758,gate_pass,0,1,3,0
+GSM6638254,osteosarcoma,osteosarcoma,osteosarcoma MG63.3 in vitro,hg19,7990,127066,4427,839,332,0.699167,0.744395,disclosed_below_0.90,821,0.99353879,3,3
+GSM5952324,medulloblastoma,medulloblastoma,medulloblastoma MB3076,GRCh38,3075,79163,2467,699,302,0.5825,0.67713,disclosed_below_0.90,543,0.99314073,3,3
+GSE210745_MMlines,melanoma,melanoma,melanoma MM lines mix,GRCh38,936,288643,11624,1119,419,0.9325,0.939462,gate_pass,0,1,3,0
+GSM8800250,pAML xeno,pAML_NUP98_NSD1,pAML NUP98-NSD1 FL xenograft,GRCh38,8967,185598,8463,1199,445,0.999167,0.997758,gate_pass,101,0.99945581,3,0
+GSM6659807,NB MYCN M1,neuroblastoma,NB MYCN-amp M1 BM,GRCh38,7568,186434,8604,1191,445,0.9925,0.997758,gate_pass,0,1,3,0
+GSE129785_TME-All,BCC/SCC TME,BCC_SCC_TME,TME All,hg38_liftover,37818,579545,30116,1197,445,0.9975,0.997758,gate_pass,0,1,3,0

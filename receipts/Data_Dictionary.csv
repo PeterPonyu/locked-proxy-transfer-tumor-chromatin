@@ -1,0 +1,12 @@
+﻿file,field,definition,unit_or_values
+Overlay_Census.csv,coverage_status,gate_pass when both frozen-panel gene and TF occupancy meet the 0.90 threshold; otherwise disclosed_below_0.90,gate_pass / disclosed_below_0.90
+Overlay_Census.csv,gene_coverage_fraction,"Fraction of 1,200 frozen-panel genes with at least one linked peak",0 to 1
+Overlay_Census.csv,tf_coverage_fraction,Fraction of 446 frozen-panel TFs with at least one linked peak,0 to 1
+Locked_Reference_Pairs.csv,observed_spearman_rho,Observed rank agreement between a tumor overlay graph and a locked reference graph,Spearman rho
+Locked_Reference_Pairs.csv,fraction_explained_by_additive_marginals,Additive row-plus-column prediction divided by observed agreement,ratio; values above 1 indicate over-prediction
+Locked_Reference_Pairs.csv,residual_spearman_rho,Rank agreement remaining after each matrix's own additive TF-row plus gene-column fit,Spearman rho
+TF_Disjoint_Probe.csv,adjusted_spearman_rho_mean,Mean edge-only TF-disjoint probe correlation after marginal adjustment,Spearman rho
+TF_Disjoint_Probe.csv,permutation_p,Plus-one permutation p value based on 999 permutations,0 to 1; minimum lattice value 0.001
+Tumor_Peer_Pairs.csv,same_disease_label,Whether both accessions share the manuscript disease label,yes / no
+CRC_Paired_Validation.csv,source_matched_pair,Whether primary and liver-metastasis samples share the same source model,yes / no
+Neural_PerturbSeq_Eligibility.csv,eligible,Whether the TF met all prespecified per-TF eligibility criteria,yes / no

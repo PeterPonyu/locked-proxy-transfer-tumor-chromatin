@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the code or the tables, please cite the article and the Zenodo record."
+title: "Measuring locked-proxy transfer of a frozen accessibility/motif construct"
+type: software
+authors:
+  - family-names: Fu
+    given-names: Zeyu
+    orcid: "https://orcid.org/0009-0001-8329-0108"
+  - family-names: Fu
+    given-names: Jiawei
+license: "MIT AND CC-BY-4.0"
+repository-code: "https://github.com/PeterPonyu/locked-proxy-transfer-tumor-chromatin"
+url: "https://doi.org/10.5281/zenodo.22068177"
+date-released: 2026-08-27
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22068177
+    description: Results behind the figures and tables

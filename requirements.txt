@@ -1,0 +1,14 @@
+# Reference environment for the frozen locked-proxy transfer array.
+# Python 3.13.7, x86-64 Linux. The array is CPU-only: no accelerator, no
+# cluster scheduler, and no hyperparameter search is required.
+# These are the versions the archived receipts were produced under.
+anndata==0.12.3
+h5py==3.15.1
+numpy==2.2.6
+pandas==2.3.3
+pyfaidx==0.9.0.4
+scikit-learn==1.6.1
+scipy==1.16.2
+
+# Figure assembly and typesetting are outside pip: R 4.3.3 and
+# pdfTeX 1.40.25 (TeX Live 2023).

@@ -1,0 +1,6 @@
+﻿validation_check,observed_result,inference_or_disposition,exact_p_value,assignment_count
+Neural Perturb-seq eligibility,8 eligible TFs of 20 required,Prespecified gate failed; endpoint not estimated,,
+CRC source matching,0.7192 matched vs 0.7173 mismatched; difference 0.0019,Exploratory assignment test,0.66666667,6
+CRC gene coverage shift,-0.0067,Exploratory sign-flip test,0.25,8
+CRC TF coverage shift,-0.0052,Exploratory sign-flip test,0.5,8
+CRC mean locked-rho shift,+0.0081,Exploratory sign-flip test,0.25,8

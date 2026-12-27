@@ -1,0 +1,17 @@
+# Settings of the scripts.
+
+# Directory that contains datasets/ (GEO 10x peak folders).
+export SCREG_DATA_ROOT=/path/to/local/data
+
+# Optional: adult reference graphs.
+# export SCREG_LOCKED_GRAPHS=/path/to/locked/graphs
+
+# Optional prefix of the folder names under
+# $SCREG_DATA_ROOT/datasets/extension_pilots/. Empty by default.
+# export SCREG_PILOT_PREFIX=
+
+# Optional second folder for the JSON files.
+# export SCREG_TRACKED_DIR=/path/to/tracked/json
+
+# Optional interpreter. Defaults to python3 on PATH.
+# export ANALYSIS_PYTHON=python3
